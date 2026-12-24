@@ -1,6 +1,16 @@
 {
   "bulletin": [
     {
+      "id": 70,
+      "title": "横浜市立荏田南中学校吹奏楽部 第32回 定期演奏会",
+      "type": "短期",
+      "startDate": "2026.12.25",
+      "endDate": "2027.04.01",
+      "images": [
+        "https://lh3.googleusercontent.com/d/1Xfo0oND1Ct4UtoCnlsk_cR6orAhbfxFu"
+      ]
+    },
+    {
       "id": 64,
       "title": "年末年始の資源とごみの収集日程",
       "type": "短期",
